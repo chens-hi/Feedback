@@ -31,12 +31,10 @@
 | 标签 | 含义 |
 |------|------|
 | `status: 待确认` | 刚提交，等待确认 / 评估 |
-| `status: 已确认` | 已确认有效 |
-| `status: 进行中` | 有人认领，正在处理 |
+| `status: 进行中` | 已确认有效并开始处理（原「已确认 / 进行中」合并） |
 | `status: 待反馈` | 需要提交者补充信息 |
 | `status: 已解决` | 已处理 / 已采纳，关闭 |
-| `status: 暂缓` | 暂时不做，说明原因后关闭 |
-| `status: 不修复` | 决定不处理，说明原因后关闭 |
+| `status: 不处理` | 暂缓 / 不修复（合并），说明理由后关闭 |
 
 ## 辅助标签
 
@@ -52,13 +50,13 @@
 ## 状态流转规则
 
 ```
-待确认 → 已确认 → 进行中 → 已解决
-              ↘ 待反馈（→ 已确认 / 已解决）
-              ↘ 暂缓 / 不修复 / 重复
+待确认 → 进行中 → 已解决
+          ↘ 待反馈（→ 进行中 / 已解决）
+          ↘ 不处理
 ```
 
 - **待反馈**是唯一需要提交者动作的状态：请及时补充，长期不回复会先提示再关闭。
-- **重复 / 不修复 / 暂缓**都应在评论区写明理由。
+- **重复 / 不处理**都应在评论区写明理由。
 
 ---
 
@@ -96,12 +94,10 @@ const labels = [
   { name: "P2 中", color: "eab308", description: "🟡 一般问题" },
   { name: "P3 低", color: "22c55e", description: "🟢 轻微 / 低频" },
   { name: "status: 待确认", color: "8250df", description: "刚提交，等待确认 / 评估" },
-  { name: "status: 已确认", color: "8250df", description: "已确认有效" },
-  { name: "status: 进行中", color: "8250df", description: "有人认领，正在处理" },
+  { name: "status: 进行中", color: "8250df", description: "已确认有效并开始处理" },
   { name: "status: 待反馈", color: "8250df", description: "需要提交者补充信息" },
   { name: "status: 已解决", color: "8250df", description: "已处理 / 已采纳" },
-  { name: "status: 暂缓", color: "8250df", description: "暂时不做" },
-  { name: "status: 不修复", color: "8250df", description: "决定不处理" },
+  { name: "status: 不处理", color: "8250df", description: "暂缓 / 不修复" },
   { name: "duplicate", color: "cfd8dc", description: "🔁 与已有 Issue 重复" },
   { name: "good first issue", color: "7057ff", description: "🌱 适合新人上手" },
   { name: "help wanted", color: "008672", description: "🙋 欢迎认领" },

@@ -15,6 +15,8 @@
 |------|--------|------|------|
 | OmniEdit | 随心编辑器 | 🐞 — | 💡 2/2 |
 | Shortcuts | 快捷图标 | 🐞 — | 💡 1/1 |
+| OmniTerm | 随心终端 | 🐞 — | 💡 — |
+| NetSail | 网上冲浪 | 🐞 — | 💡 — |
 
 > 后续新开发的项目，在 `.github/ISSUE_TEMPLATE/` 对应模板的「项目名字」下拉里加一个选项即可。
 
@@ -46,7 +48,7 @@ Feedback/
 
 1. 点右上角 **Issues → New issue**
 2. 按内容选对应模板：**🐞 问题反馈 / 💡 建议反馈**
-3. 填写字段：**项目名字（OmniEdit - 随心编辑器 / Shortcuts - 快捷图标 二选一）→ 标题 → 描述 → 日志与截图**
+3. 填写字段：**项目名字（OmniEdit - 随心编辑器 / Shortcuts - 快捷图标 / OmniTerm - 随心终端 / NetSail - 网上冲浪 四选一）→ 标题 → 描述 → 日志与截图**
 4. 提交前用 `docs/feedback-checklist.md` 自查一遍
 
 > 详细规范见 [CONTRIBUTING.md](CONTRIBUTING.md)
@@ -64,7 +66,7 @@ Feedback/
 |------|------|
 | 类型 | `问题` `建议`（由模板自动附带） |
 | 优先级 | `P0 紧急` `P1 高` `P2 中` `P3 低` |
-| 状态 | `status: 待确认` `status: 已确认` `status: 进行中` `status: 待反馈` `status: 已解决` `status: 暂缓` `status: 不修复` |
+| 状态 | `status: 待确认` `status: 进行中` `status: 待反馈` `status: 已解决` `status: 不处理` |
 | 其他 | `duplicate` `good first issue` `help wanted` `wontfix` |
 
 完整说明见 [LABELS.md](LABELS.md)
@@ -78,6 +80,8 @@ Feedback/
 ```
 [OmniEdit - 随心编辑器] 编辑后保存失败，提示权限不足
 [Shortcuts - 快捷图标] 新增快捷指令后列表未刷新
+[OmniTerm - 随心终端] SSH 连接后提示认证失败
+[NetSail - 网上冲浪] 打开部分网站显示白屏
 ```
 
 规范的标题能让别人一眼看懂，也方便检索和去重。
@@ -86,13 +90,15 @@ Feedback/
 
 ## ➕ 如何新增项目
 
-目前「项目名字」下拉仅两项：**OmniEdit - 随心编辑器、Shortcuts - 快捷图标**。
-后续新开发了应用，在 `.github/ISSUE_TEMPLATE/feedback.yml` 的 `项目名字` 下拉里加一个选项即可，示例：
+目前「项目名字」下拉共四项：**OmniEdit - 随心编辑器、Shortcuts - 快捷图标、OmniTerm - 随心终端、NetSail - 网上冲浪**。
+后续新开发了应用，在 `.github/ISSUE_TEMPLATE/problem.yml`、`suggestion.yml` 的 `项目名字` 下拉里加一个选项即可，示例：
 
 ```yaml
 options:
   - OmniEdit - 随心编辑器
   - Shortcuts - 快捷图标
+  - OmniTerm - 随心终端
+  - NetSail - 网上冲浪
   - 新应用名   # 新增的应用
 ```
 

@@ -15,7 +15,7 @@ const REPO = process.env.REPO || 'chens-hi/Feedback';
 const README = path.join(__dirname, '..', 'README.md');
 
 // 与 README 项目列表一致的项目前缀
-const PROJECTS = ['OmniEdit', 'Shortcuts'];
+const PROJECTS = ['OmniEdit', 'Shortcuts', 'OmniTerm', 'NetSail'];
 
 async function fetchAllIssues() {
   const issues = [];

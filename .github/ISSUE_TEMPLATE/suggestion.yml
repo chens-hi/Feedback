@@ -16,6 +16,8 @@ body:
       options:
         - OmniEdit - 随心编辑器
         - Shortcuts - 快捷图标
+        - OmniTerm - 随心终端
+        - NetSail - 网上冲浪
     validations:
       required: true
 
